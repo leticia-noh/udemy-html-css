@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<head>
+    <title>Forms</title>
+</head>
+
+<body>
+    <h1>Forms and Form Controls</h1>
+
+    <h2>Simple Text Input</h2>
+    <input type="text">
+
+    <h2>Multiline Input</h2>
+    <textarea rows="5" cols="20"></textarea>
+
+    <h2>Range</h2>
+    <input type="range" min="0" max="10" step="2">
+
+    <h2>Checkbox</h2>
+    <label for="agree">I agree</label>
+    <input type="checkbox" id="agree">
+
+    <h2>Select</h2>
+    <label for="pokemons">Choose your starter Pokémon!</label>
+    <select name="pokemons" id="pokemons">
+        <option value="bulbasaur">Bulbasaur</option>
+        <option value="charmander">Charmander</option>
+        <option value="squirtle">Squirtle</option>
+    </select>
+
+    <h2>Radio Buttons</h2>
+    <label for="option1">Choose me</label>
+    <input type="radio" id="option1" name="options" value="op1">
+    
+    <label for="option2">No, choose <strong>me</strong></label>
+    <input type="radio" id="option2" name="options" value="op2">
+    
+    <label for="option3">¯\_(ツ)_/¯</label>
+    <input type="radio" id="option3" name="options" value="op3">
+
+    <h2>Button</h2>
+    <button>Our First Button</button>
+
+    <h2>Simple forms</h2>
+
+    <h3>Google Search</h3>
+    <form action="http://www.google.com/search">
+        <input type="text" name="q">
+        <button>Search on Google</button>
+    </form>
+
+    <h3>Personal Information</h3>
+    <form action="">
+        <label for="firstname">First name</label>
+        <input type="text" id="firstname" name="firstname" placeholder="First Name">
+
+        <label for="lastname">Last name</label>
+        <input type="text" id="lastname" name="lastname" placeholder="Last Name">
+
+        <label for="number">Favorite number</label>
+        <input type="number" id="number" name="favoritenumber" placeholder="Favorite number">
+
+        <label for="color">Favorite color</label>
+        <input type="color" id="color" name="favoritecolor" placeholder="Favorite color">
+
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" placeholder="Email">
+
+        <label for="password">Password</label>
+        <input type="password" id="password" name="password" placeholder="Password">
+        <button>Submit</button>
+    </form>
+
+</body>
+</html>
