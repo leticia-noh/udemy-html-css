@@ -1,0 +1,24 @@
+h1 {
+    font-size: 60px;
+    font-family: sans-serif;
+    text-align: center;
+}
+
+h2 {
+    font-size: 50px;
+    font-style: italic;
+    color: #a900fe
+}
+
+h3 {
+    font-family: "Indie Flower", cursive;
+    font-size: 35px;
+    color: rgb(255, 33, 148);
+}
+
+p {
+    font-weight: 100;
+    font-size: 40px;
+    line-height: 2;
+    letter-spacing: 10px;
+}
