@@ -6,6 +6,11 @@ h1 {
     letter-spacing: 15px;
 }
 
+h3 {
+    font-weight: 800;
+    font-style: oblique;
+}
+
 body {
     font-family: Inter, 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
     text-align: justify;

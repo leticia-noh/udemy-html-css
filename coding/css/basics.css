@@ -1,21 +1,22 @@
 body {
-    background-color: rgb(255, 200, 255)
+    color: purple;
+    background-color: rgb(255, 200, 255);
 }
 
 h1 {
-    color: #2f4f4f;
-    background-color: rgba(32, 178, 170, 0.6);
+    color: #ff0073;
+    background-color: rgba(255, 0, 149, 0.31);
 }
 
 h3 {
-    color: cornflowerblue;
+    color: purple;
 }
 
 a {
     color: deeppink;
-    background-color: lightpink;
+    background-color: rgba(255, 27, 160, 0.25);
 }
 
 li {
-    background-color: cornsilk;
+    background-color: rgba(255, 0, 149, 0.20);
 }
