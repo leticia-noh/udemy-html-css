@@ -9,6 +9,7 @@
   <style>
     h2 {
       color: #ff0073;
+      font-size: 35px;
     }
   </style>
 
@@ -25,8 +26,8 @@
 <body>
   <h1>Amadeus</h1>
   <div>
-    <a href="/drama">Drama</a>, <a href="/music">Music</a>,
-    <a href="/history">History</a>
+    <a class="tag" href="/drama">Drama</a>, <a class="tag" href="/music">Music</a>,
+    <a class="tag" href="/history">History</a>
   </div>
   <h2>Summary</h2>
   <p style="color:purple;">
@@ -46,7 +47,7 @@
     mediocrity
   </p>
   <h2>Cast</h2>
-  <ul>
+  <ul id="cast">
     <li>F. Murray Abraham <span>Antonio Salieri</span></li>
     <li>Tom Hulce <span>Wolfgang Amadeus Mozart</span></li>
     <li>Elizabeth Berridge <span>Constanze Mozart</span></li>
@@ -58,7 +59,7 @@
   <hr />
   <h2>User Reviews</h2>
   <div>
-    <span>Featured Review</span>
+    <span id="featured">Featured Review</span>
     <h3>A Genius Movie About A Genius</h3>
     <h4>10/10</h4>
     <p style="color:purple;">

@@ -14,9 +14,20 @@ h3 {
 
 a {
     color: deeppink;
+}
+
+a:visited {
+    color: rgb(99, 0, 193);
+}
+
+a:hover {
     background-color: rgba(255, 27, 160, 0.25);
 }
 
-li {
-    background-color: rgba(255, 0, 149, 0.20);
+#featured {
+    background-color: rgba(255, 20, 145, 0.6);
+}
+
+.tag {
+    background-color: rgb(255, 200, 255);
 }

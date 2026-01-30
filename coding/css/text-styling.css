@@ -4,8 +4,8 @@ h1 {
     font-weight: 700;
     text-align: center;
     letter-spacing: 15px;
-   
     text-shadow: -2px 2px 1px magenta, -3px 3px 2px rgb(1, 187, 187);
+    text-transform: uppercase;
 }
 
 h3 {
@@ -29,4 +29,23 @@ ul {
 
 a {
     font-style: italic;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+#featured {
+    font-size: 20px;
+    font-weight: 500;
+}
+
+#cast {
+    list-style-type: circle;   
+}
+
+.tag {
+    font-size: larger;
+    font-weight: bold;
 }
