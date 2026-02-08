@@ -49,3 +49,7 @@ a:hover {
     font-size: larger;
     font-weight: bold;
 }
+
+ol > li {
+    border: 1px solid deeppink;
+}
