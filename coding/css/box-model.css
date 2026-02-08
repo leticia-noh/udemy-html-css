@@ -1,0 +1,31 @@
+h1 {
+    /* border-width: 2px;
+    border-style: solid;
+    border-color: gold; */
+    border: 2px solid darkmagenta;
+    border-right-color: purple;
+    border-left-color: purple;
+    width: 500px;
+    height: 60px;
+}
+
+#container {
+    width: 600px;
+    height: 400px;
+    border: 1px solid black;
+    margin: 20px;
+}
+
+.box {
+    border: 1px solid orange;
+    height: 200px;
+    width: 50%;
+    margin: 30px;
+}
+
+#link {
+    font-size: 30px;
+    border: 1px solid red;
+    padding-right: 30px;
+    padding-left: 5%;
+}
