@@ -29,3 +29,16 @@ h1 {
     padding-right: 30px;
     padding-left: 5%;
 }
+
+.box2 {
+    background-color: plum;
+    margin: 30px;
+    height: 200px;
+    width: 200px;
+    border: 5px solid #00c9c9;
+    padding: 10px;
+}
+
+#alternate {
+    box-sizing: border-box;
+}
