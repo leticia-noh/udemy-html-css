@@ -110,3 +110,30 @@ p {
     border-radius: 20px;
     box-shadow: 10px 10px 15px grey;
 }
+
+.overflow {
+    display: inline-block;
+    height: 300px;
+    width: 300px;
+    border: 3px solid black;
+}
+
+#o1 {
+    overflow: clip;
+}
+
+#o2 {
+    overflow: hidden;
+}
+
+#o3 {
+    overflow: scroll;
+}
+
+#o4 {
+    overflow: auto;
+}
+
+#o5 {
+    overflow: visible;
+}
