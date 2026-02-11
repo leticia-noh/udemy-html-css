@@ -9,6 +9,10 @@ h1 {
     height: 60px;
 }
 
+p {
+    font-size: large;
+}
+
 #container {
     width: 600px;
     height: 400px;
@@ -41,4 +45,38 @@ h1 {
 
 #alternate {
     box-sizing: border-box;
+}
+
+#nemo {
+    height: 300px;  /* não se aplica */
+    width: 100px;  /* não se aplica */
+    border: 5px solid teal;
+    padding: 10px;
+    margin: 20px;
+}
+
+#repudiandae {
+    display: block;
+    height: 50px;
+    width: 100px;
+    border: 5px solid teal;
+    margin: 20px;
+    padding: 30px;
+}
+
+#dolores {
+    display: inline-block;
+    height: 20px;
+    width: 50px;
+    border: 5px solid teal;
+    margin: 20px;
+    padding: 30px;
+}
+
+.box {
+    border: 1px solid red;
+    height: 200px;
+    width: 200px;
+    margin: 0;
+    display: inline-block;
 }
