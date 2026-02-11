@@ -80,3 +80,25 @@ p {
     margin: 0;
     display: inline-block;
 }
+
+#container {
+    border: 1px solid purple;
+    background-color: lavenderblush;
+    height: 400px;
+    width: 400px;
+}
+
+#container h3 {
+    text-align: center;
+    border: 1px solid purple;
+    width: 150px;
+    margin: 0 auto;
+}
+
+#p1 {
+    margin: 20px 0;
+}
+
+#p2 {
+    margin: 15px 0;
+}
