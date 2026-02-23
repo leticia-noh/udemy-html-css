@@ -1,0 +1,6 @@
+.box {
+    background-color: purple;
+    height: 20px;  /* a px is not equivalent to an actual device pixel */
+    width: 20px;
+    margin: 200px;
+}
