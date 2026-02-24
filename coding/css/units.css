@@ -1,3 +1,7 @@
+body {
+    margin: 0;
+}
+
 .container {
     border: 1px solid black;
     height: 600px;
@@ -34,6 +38,12 @@ p {
     font-size: 2rem;
 }
 
+.pixels {
+    background-color: lightblue;
+    width: 50vw;
+    height: 100vh;
+}
+
 .pixels h1 {
     font-size: 96px;
 }
@@ -48,6 +58,9 @@ p {
 
 .container2 {
     font-size: 20px;
+    background-color: plum;
+    width: 100%;
+    height: 100vh;
 }
 
 .container2 h2 {
