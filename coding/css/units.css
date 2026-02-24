@@ -45,3 +45,17 @@ p {
 .pixels p {
     font-size: 32px;
 }
+
+.container2 {
+    font-size: 20px;
+}
+
+.container2 h2 {
+    font-size: 4em;
+    margin: 0;
+    margin-left: 1.5em;
+}
+
+.container2 p {
+    font-size: 1.5em;
+}
