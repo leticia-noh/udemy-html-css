@@ -1,0 +1,6 @@
+.box {
+    
+    height: 360px;
+    width: 400px;
+    background-image: linear-gradient(cyan, yellow 20%, magenta 40%);
+}
