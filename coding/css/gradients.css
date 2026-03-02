@@ -1,6 +1,25 @@
+h2 {
+    margin-top: 50px;
+}
+
 .box {
     
     height: 360px;
     width: 400px;
     background-image: linear-gradient(cyan, yellow 20%, magenta 40%);
+}
+
+.box2 {
+    height: 380px;
+    width: 400px;
+    background-image: radial-gradient(cyan, magenta);
+    display: inline-block;
+    margin-right: 50px;
+}
+
+.box3 {
+    height: 380px;
+    width: 700px;
+    background-image: radial-gradient(cyan, magenta);
+    display: inline-block;
 }
