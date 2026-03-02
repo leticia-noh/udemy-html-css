@@ -23,3 +23,9 @@ h2 {
     background-image: radial-gradient(cyan, magenta);
     display: inline-block;
 }
+
+.box4 {
+    height: 380px;
+    width: 700px;
+    background-image: conic-gradient(cyan, yellow, magenta, cyan);
+}
