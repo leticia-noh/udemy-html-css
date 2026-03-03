@@ -12,3 +12,25 @@ p {
     top: 40px;
     left: 40px;
 }
+
+.box {
+    background-color: darkslategray;
+    height: 200px;
+    width: 200px;
+    display: inline-block;
+    margin-top: 50px;
+    position: relative;
+}
+
+.special {
+    background-color: coral;
+    position: absolute;
+    bottom: 55px;
+    left: 0px;
+}
+
+.box span {
+    color: white;
+    background-color: coral;
+    position: absolute;
+}
