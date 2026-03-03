@@ -29,3 +29,9 @@ h2 {
     width: 700px;
     background-image: conic-gradient(cyan, yellow, magenta, cyan);
 }
+
+.box5 {
+    height: 380px;
+    width: 700px;
+    background-image: repeating-linear-gradient(45deg, #3f87a6, #ebf8e1 15%, #f69d3c 20%);
+}
