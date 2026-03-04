@@ -1,0 +1,23 @@
+.btn {
+    border: 2px solid black;
+    padding: 10px 20px;
+    display: inline-block;
+    margin: 30px;
+}
+
+.btn:hover {
+    background-color: orangered;
+    transition: background-color 2s;
+}
+
+.btn2 {
+    border: 2px solid black;
+    padding: 10px 20px;
+    display: inline-block;
+    margin: 30px;
+    transition: background-color 2s;
+}
+
+.btn2:hover {
+    background-color: orangered;
+}
