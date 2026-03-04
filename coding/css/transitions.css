@@ -5,19 +5,26 @@
     margin: 30px;
 }
 
-.btn:hover {
+.b1:hover {
     background-color: orangered;
     transition: background-color 2s;
 }
 
-.btn2 {
-    border: 2px solid black;
-    padding: 10px 20px;
-    display: inline-block;
-    margin: 30px;
+.b2 {
     transition: background-color 2s;
 }
 
-.btn2:hover {
+.b2:hover {
+    background-color: orangered;
+}
+
+.b3 {
+    color: orangered;
+    background-color: white;
+    transition: background-color 2s;
+}
+
+.b3:hover {
+    color: white;
     background-color: orangered;
 }
