@@ -39,3 +39,13 @@
 .b4:hover {
     transform: translateX(50px);
 }
+
+.b5 {
+    color: orangered;
+    transition: background-color 2s ease-in 1s, color 1s ease-out 3s;
+}
+
+.b5:hover {
+    color: white;
+    background-color: orangered;
+}
