@@ -3,6 +3,7 @@
     padding: 10px 20px;
     display: inline-block;
     margin: 30px;
+    text-decoration: none;
 }
 
 .b1:hover {
@@ -21,10 +22,20 @@
 .b3 {
     color: orangered;
     background-color: white;
-    transition: background-color 2s;
+    transition: color 2s, background-color 2s;
 }
 
 .b3:hover {
     color: white;
     background-color: orangered;
+}
+
+.b4 {
+    color: orangered;
+    background-color: white;
+    transition: transform 3s ease-out;
+}
+
+.b4:hover {
+    transform: translateX(50px);
 }
