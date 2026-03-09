@@ -1,3 +1,7 @@
+h2 {
+    margin: 50px 0;
+}
+
 .box {
     width: 100px;
     height: 100px;
@@ -12,4 +16,14 @@
 
 .rotate {
     transform: rotate(45deg);
+}
+
+.scale {
+    margin-left: 50px;
+    transform: scale(2);
+}
+
+.scale2 {
+    margin-left: 50px;
+    transform: scale(0.5);
 }
