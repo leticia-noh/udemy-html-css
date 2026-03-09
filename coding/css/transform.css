@@ -9,3 +9,7 @@
     background-color: orangered;
     transform: translate(90px, 20px);
 }
+
+.rotate {
+    transform: rotate(45deg);
+}
