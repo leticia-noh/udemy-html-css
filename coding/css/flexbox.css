@@ -11,8 +11,12 @@ h1 {
 }
 
 .box {
-  width: 150px;
+  width: 350px;
   height: 150px;
   font-size: 4rem;
   text-align: center;
+}
+
+.c2 {
+  flex-wrap: wrap-reverse;
 }
