@@ -1,0 +1,42 @@
+h1 {
+  font-size: 5rem;
+  text-align:center;
+}
+
+.container  {
+  background-color: #283593;
+  margin: 0 auto;
+  width: 1200px;
+  height: 800px;
+  display: flex;
+}
+
+span {
+  width: 250px;
+  color: white;
+  background-color: #26C6DA;
+  font-size: 3rem;
+  border: 1px solid black;
+  text-align:center;
+  border-radius: 20px;
+}
+
+.s2 {
+    height: 150px;
+}
+
+.c1 {
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    align-content: center;
+}
+
+.c2 {
+    margin-top: 50px;
+    flex-direction: column;
+    flex-wrap: wrap;
+    align-content: flex-end;
+    align-items: flex-end;
+    justify-content: flex-end;
+}
