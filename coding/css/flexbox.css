@@ -10,13 +10,21 @@ h1 {
   display: flex;
 }
 
+.c2 {
+  flex-wrap: wrap-reverse;
+}
+
+.c3 {
+  justify-content: space-between;
+}
+
 .box {
-  width: 350px;
+  width: 150px;
   height: 150px;
   font-size: 4rem;
   text-align: center;
 }
 
-.c2 {
-  flex-wrap: wrap-reverse;
+.b2 {
+  width: 350px;
 }
