@@ -23,6 +23,11 @@ h1 {
     max-width: 150px;
 }
 
+.s2 {
+    width: 300px;
+    flex-shrink: 3;
+}
+
 p {
     background-color: lightpink;
     margin: 0;
@@ -31,4 +36,9 @@ p {
 
 .p1 {
     flex-grow: 2;
+}
+
+.p2 {
+    width: 1000px;
+    flex-grow: 1;
 }
