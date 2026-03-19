@@ -28,6 +28,11 @@ h1 {
     flex-shrink: 3;
 }
 
+.s3 {
+    width: 150px;
+    flex: initial;
+}
+
 p {
     background-color: lightpink;
     margin: 0;
@@ -41,4 +46,9 @@ p {
 .p2 {
     width: 1000px;
     flex-grow: 1;
+}
+
+.p3 {
+    width: 500px;
+    flex: auto;
 }
