@@ -30,6 +30,12 @@ h1 {
   align-content: space-around;
 }
 
+.c6 {
+  height: 300px;
+  justify-content: center;
+  align-items: center;
+}
+
 .box {
   width: 150px;
   height: 150px;
@@ -43,4 +49,8 @@ h1 {
 
 .b5 {
   width: 300px;
+}
+
+.b6.special {
+  align-self: flex-end;
 }
