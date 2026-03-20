@@ -6,21 +6,31 @@ body {
     background-color: #37474F;
     height: 70px;
     display: flex;
-    justify-content: flex-start;
+    justify-content: space-between;
     align-items: center;
+}
+
+.left {
+    background-color: red;
+    display: flex;
+    justify-content: space-between;
+    width: 350px;
+}
+
+.right {
+    background-color: blue;
+    display: flex;
+    justify-content: space-around;
+    width: 350px;
 }
 
 .navlink {
     color: white;
-    font-size: 2rem;
+    font-size: 1.5rem;
     text-decoration: none;
-    margin: 0 30px;
+    /*margin: 0 30px;*/
 }
 
 .navlink:hover {
     text-decoration: underline white 1.5px;
-}
-
-.right {
-    margin-left: auto;
 }
