@@ -13,3 +13,9 @@ body {
         background-color: yellow;
     }
 }
+
+@media only screen and (width >= 1400px) {
+    body {
+        background-color: green;
+    }
+}
