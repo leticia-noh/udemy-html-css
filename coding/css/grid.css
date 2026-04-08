@@ -25,6 +25,12 @@
   grid-template-columns: fit-content(300px) fit-content(500px) fit-content(300px);
 }
 
+.c5 {
+  grid-template: 1fr 1fr / repeat(4, 1fr);
+  column-gap: 20px;
+  row-gap: 20px;
+}
+
 .box {
   color: white;
   font-size: 1.5rem;
