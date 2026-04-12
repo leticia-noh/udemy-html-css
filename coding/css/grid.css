@@ -31,8 +31,26 @@
   row-gap: 20px;
 }
 
+.c6 {
+  grid-template: repeat(4, 1fr) / repeat(4, 1fr);
+}
+
 .box {
   color: white;
   font-size: 1.5rem;
   text-align: center;
+}
+
+.first {
+  grid-column-start: 4;
+  grid-column-end: 5;
+  grid-row-start: 3;
+  grid-row-end: 4;
+}
+
+.second {
+  grid-column-start: 2;
+  grid-column-end: 3;
+  grid-row-start: 2;
+  grid-row-end: 4;
 }
