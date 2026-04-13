@@ -35,6 +35,12 @@
   grid-template: repeat(4, 1fr) / repeat(4, 1fr);
 }
 
+.c7 {
+  grid-template-areas:
+    "a a c"
+    "b b c";
+}
+
 .box {
   color: white;
   font-size: 1.5rem;
@@ -53,4 +59,16 @@
   grid-column-end: span 2;
   grid-row-start: 1;
   grid-row-end: span 2;
+}
+
+.a {
+  grid-area: a;
+}
+
+.b {
+  grid-area: b;
+}
+
+.c {
+  grid-area: c;
 }
