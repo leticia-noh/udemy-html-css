@@ -29,6 +29,11 @@
     animation-iteration-count: infinite;
 }
 
+.b4 {
+    animation: 2s move2 ease-in-out;
+    animation-fill-mode: forwards;
+}
+
 
 /*@keyframes colorchange {
     from {
@@ -93,5 +98,15 @@
     100% {
         transform: translateX(0);
         background-color: plum;
+    }
+}
+
+@keyframes move2 {
+    0% {
+        transform: translateX(0);
+    }
+    100% {
+        transform: translateX(300px);
+        background-color: darkslategrey;
     }
 }
